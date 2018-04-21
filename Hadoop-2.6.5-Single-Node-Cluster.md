@@ -205,9 +205,11 @@ Before editing the .bashrc file in hduser's home directory, we need to find the 
 
 `hduser@tanya:~$ update-alternatives --config java`
 
+```
 There is only one alternative in link group java (providing /usr/bin/java): /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
 
 Nothing to configure.
+```
 
 Append the following at the end of ~/.bashrc file
 
