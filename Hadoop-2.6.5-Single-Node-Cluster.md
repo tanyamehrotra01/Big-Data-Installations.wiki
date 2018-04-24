@@ -1,3 +1,19 @@
+# What is Hadoop?
+Hadoop is the backbone of Big Data Operations. It is made up of modules, each having its own function.
+
+1. ### Distributed File System
+It helps in storing the data in an easily accessible format across linked storage devices. 
+
+2. ### Map Reduce
+Reads the database and puts it in a format suitable for analysis (Map) and performs mathematical operations on it. (Reduce)
+
+3. ### Hadoop Common
+Provides tools in Java needed by the user to read the data stored under Hadoop File System.
+
+4. ### Yarn
+Manages the resources of the system storing the data and running the analysis.
+
+
 # INSTALL HADOOP 2.6.5 SINGLE NODE CLUSTER ON UBUNTU
 
 
